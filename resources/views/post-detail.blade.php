@@ -114,7 +114,7 @@
         }
 
         .article-body {
-            background: #fff;
+            background: #f9eecfff;
             border-radius: 20px;
             padding: 40px;
             border: 1px solid #EEF0F7;
