@@ -24,7 +24,7 @@ class HomeController extends Controller
             ->get();
 
         $petaSekolah = Galeri::whereHas('post.kategori', function ($query) {
-            $query->where('Judul', 'Peta Sekolah');
+            $query->where('judul', 'Peta Sekolah');
         })
         ->with('fotos', 'post')
         ->latest()
@@ -62,5 +62,15 @@ public function show(Post $post)
         ->get();
 
     return view('post-detail', compact('post', 'allPhotos', 'heroImage', 'relatedPosts'));
+    }
+
+    public function semuaPostingan()
+    {
+        $posts = Post::where('status', 'published')
+            ->with(['kategori', 'user', 'galeris.fotos'])
+            ->latest()
+            ->get();
+
+        return view('arsip_berita', compact('posts'));
     }
 }

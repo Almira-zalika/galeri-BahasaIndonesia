@@ -14,7 +14,8 @@ class PostsTable
     {
         return $table
             ->columns([
-                TextColumn::make('Judul')
+                TextColumn::make('judul')
+                    ->label('Judul')
                     ->searchable(),
                 TextColumn::make('kategori.Judul')
                     ->label('Kategori')

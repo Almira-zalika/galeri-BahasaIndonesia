@@ -26,7 +26,7 @@ class AdminPanelProvider extends PanelProvider
         return $panel
             ->default()
             ->id('admin')
-            ->path('Almira')
+            ->path('admin')
             ->login()
             ->spa()
             ->unsavedChangesAlerts()

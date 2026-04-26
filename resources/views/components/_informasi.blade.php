@@ -1,46 +1,45 @@
-            <!-- INFORMASI TERKINI (DINAMIS DARI POSTS) -->
-            <div id="Informasi-Terkini" class="flex flex-col" style="gap: 24px; width: 66.6%;">
-                <div class="flex justify-between items-end">
-                    <div>
-                        <span class="section-badge" style="text-align: left;">INFORMASI TERKINI</span>
-                        <h2 class="section-title" style="text-align: left; font-size: 22px; margin-top: 6px;">Berita & Prestasi Terbaru</h2>
-                    </div>
-                    <a href="{{ route('home') }}#Informasi-Terkini" class="font-semibold text-[#FF6B18] text-sm hover:underline">Lihat Semua →</a>
-                </div>
+<div id="Informasi-Terkini" style="flex: 0 0 66.6%; display: flex; flex-direction: column; gap: 24px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end;">
+        <div>
+            <span class="section-badge" style="background: #E7E1C5; color: #383F1C; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 600;">INFORMASI TERKINI</span>
+            <h2 style="color: #383F1C; font-size: 22px; font-weight: 700; margin-top: 8px;">Berita & Prestasi Terbaru</h2>
+        </div>
+        <a href="{{ route('post.index') }}" style="color: #383F1C; font-weight: 600; text-decoration: none; font-size: 14px;" class="view-all-link">Lihat Semua →</a>
+    </div>
 
-                <div class="flex" style="gap: 20px;">
-                    @forelse($posts->take(2) as $post)
-                        @php
-                            // Ambil foto pertama dari galeri pertama post ini
-                            $thumbnail = null;
-                            if ($post->galeris->isNotEmpty()) {
-                                $firstGalery = $post->galeris->first();
-                                if ($firstGalery->fotos->isNotEmpty()) {
-                                    $thumbnail = $firstGalery->fotos->first()->file;
-                                }
-                            }
-                        @endphp
-                        <a href="{{ route('post.show', $post) }}" class="card-news" style="width: 50%;">
-                            <div class="news-card-inner">
-                                <div class="news-thumb">
-                                    <span class="card-badge">{{ strtoupper($post->kategori->judul ?? 'BERITA') }}</span>
-                                    @if($thumbnail)
-                                        <img src="{{ asset('storage/' . $thumbnail) }}" class="object-cover w-full h-full news-img" alt="{{ $post->judul }}" />
-                                    @else
-                                        <img src="{{ asset('assets/images/thumbnails/th-building.png') }}" class="object-cover w-full h-full news-img" alt="{{ $post->judul }}" />
-                                    @endif
-                                </div>
-                                <div class="flex flex-col" style="gap: 6px; padding: 4px 2px 0;">
-                                    <h3 class="font-bold" style="font-size: 14px; line-height: 1.5; color: #1A1D26;">{{ $post->judul }}</h3>
-                                    <p class="text-[#A3A6AE]" style="font-size: 12px; margin-top: auto;">{{ $post->created_at->translatedFormat('d M, Y') }}</p>
-                                </div>
-                            </div>
-                        </a>
-                    @empty
-                        <!-- Fallback jika belum ada post -->
-                        <div class="flex items-center justify-center w-full text-[#A3A6AE] font-medium" style="padding: 60px 0; background: #F1F5F9; border-radius: 16px;">
-                            Belum ada informasi — Tambahkan post via Dashboard
-                        </div>
-                    @endforelse
+    <div style="display: flex; gap: 20px;">
+        @forelse($posts->take(2) as $post)
+            @php
+                $thumbnail = null;
+                if ($post->galeris->isNotEmpty() && $post->galeris->first()->fotos->isNotEmpty()) {
+                    $thumbnail = $post->galeris->first()->fotos->first()->file;
+                }
+            @endphp
+
+            <a href="{{ route('post.show', $post) }}" class="card-news" style="width: 50%; text-decoration: none; color: inherit;">
+                
+                <div class="news-card-inner">
+                    
+                    <div class="news-thumb">
+                        <span class="card-badge">{{ $post->kategori->judul ?? 'INFO' }}</span>
+                        
+                        <img src="{{ $thumbnail ? asset('storage/' . $thumbnail) : asset('assets/images/thumbnails/th-building.png') }}" 
+                             class="news-img" 
+                             style="width: 100%; height: 100%; object-fit: cover;" />
+                    </div>
+
+                    <div style="padding: 0 4px;">
+                        <h3 style="font-size: 15px; font-weight: 700; margin: 0; color: #383F1C; line-height: 1.4;">
+                            {{ $post->judul }}
+                        </h3>
+                        <p style="color: #A3A6AE; font-size: 12px; margin-top: 8px; display: flex; align-items: center; gap: 6px;">
+                            <i class="far fa-calendar"></i> {{ $post->created_at->translatedFormat('d M, Y') }}
+                        </p>
+                    </div>
                 </div>
-            </div>
+            </a>
+        @empty
+            <div style="width: 100%; padding: 40px; text-align: center; color: #A3A6AE;">Belum ada informasi terbaru</div>
+        @endforelse
+    </div>
+</div>

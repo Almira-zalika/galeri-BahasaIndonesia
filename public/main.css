@@ -8,7 +8,8 @@ html {
 
 body {
     -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    -moz-osx-osx-font-smoothing: grayscale;
+    background-color: #F8F3E1; /* Putih Tulang */
 }
 
 a {
@@ -25,10 +26,11 @@ a {
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     transition: box-shadow 0.3s ease;
+    background: #ebeaeacc;
 }
 
 #Navbar:hover {
-    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 4px 24px rgba(56, 63, 28, 0.06); /* Shadow Hijau Rimba */
 }
 
 .nav-link {
@@ -36,14 +38,14 @@ a {
     padding: 8px 16px;
     font-size: 13px;
     font-weight: 500;
-    color: #64748B;
+    color: #383F1C; /* Hijau Rimba */
     border-radius: 50px;
     transition: all 0.25s ease;
 }
 
 .nav-link:hover {
-    color: #FF6B18;
-    background: #FFF5F0;
+        color: #ebeaeacc;
+        background: #383F1C; /* Hijau Rimba */
 }
 
 .nav-cta {
@@ -51,14 +53,15 @@ a {
     padding: 10px 22px;
     font-size: 13px;
     font-weight: 600;
-    color: #fff;
-    background: #FF6B18;
+    color: #F8F3E1; /* Putih Tulang */
+    background: #383F1C; /* Hijau Rimba */
     border-radius: 50px;
     transition: all 0.3s ease;
 }
 
 .nav-cta:hover {
-    box-shadow: 0 6px 20px rgba(255, 107, 24, 0.3);
+    background: #B0BC8F; /* Sage Green */
+    box-shadow: 0 6px 20px rgba(176, 188, 143, 0.3);
     transform: translateY(-1px);
 }
 
@@ -68,8 +71,8 @@ a {
 .section-badge {
     display: inline-block;
     padding: 6px 16px;
-    background: #FFF0E9;
-    color: #FF6B18;
+    background: #E7E1C5; /* Krem Kertas */
+    color: #383F1C; /* Hijau Rimba */
     font-size: 11px;
     font-weight: 700;
     border-radius: 50px;
@@ -81,8 +84,29 @@ a {
     font-weight: 700;
     font-size: 24px;
     line-height: 1.35;
-    color: #1A1D26;
+    color: #383F1C; /* Hijau Rimba */
     margin-top: 10px;
+}
+
+.view-all-link {
+    position: relative;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.view-all-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #383F1C; /* Hijau Rimba */
+    transition: width 0.3s ease;
+}
+
+.view-all-link:hover::after {
+    width: 100%;
 }
 
 /* ========================================
@@ -108,16 +132,16 @@ a {
     width: 38px;
     height: 38px;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(56, 63, 28, 0.12); /* Hijau Rimba Transparan */
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(176, 188, 143, 0.25); /* Border Sage Green */
     cursor: pointer;
     transition: all 0.3s ease;
 }
 
 .slider-btn:hover {
-    background: rgba(255, 255, 255, 0.25);
+    background: #B0BC8F; /* Sage Green */
     transform: scale(1.08);
 }
 
@@ -134,21 +158,21 @@ a {
 }
 
 .news-card-inner {
-    background: #fff;
+    background: #FFFFFF;
     border-radius: 16px;
     padding: 14px;
     display: flex;
     flex-direction: column;
     gap: 12px;
     height: 100%;
-    border: 1px solid #EEF0F7;
+    border: 1px solid #E7E1C5; /* Krem Kertas */
     transition: all 0.3s ease;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    box-shadow: 0 1px 3px rgba(56, 63, 28, 0.03);
 }
 
 .card-news:hover .news-card-inner {
-    border-color: rgba(255, 107, 24, 0.3);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    border-color: #B0BC8F; /* Sage Green */
+    box-shadow: 0 8px 24px rgba(56, 63, 28, 0.06);
 }
 
 .news-thumb {
@@ -174,10 +198,10 @@ a {
     left: 10px;
     z-index: 5;
     padding: 4px 12px;
-    background: rgba(255, 255, 255, 0.92);
+    background: rgba(248, 243, 225, 0.92); /* Putih Tulang */
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
-    color: #FF6B18;
+    color: #383F1C; /* Hijau Rimba */
     font-size: 10px;
     font-weight: 700;
     border-radius: 50px;
@@ -186,46 +210,20 @@ a {
 }
 
 /* ========================================
-   AGENDA CARDS
+   QUOTES / LITERACY CARDS (Pengganti Agenda)
    ======================================== */
-.card {
+.card-quote {
     display: block;
-    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.card:hover {
-    transform: translateX(4px);
-}
-
-.agenda-card-inner {
-    background: #fff;
-    border-radius: 16px;
-    padding: 14px;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    border: 1px solid #EEF0F7;
     transition: all 0.3s ease;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
 }
 
-.card:hover .agenda-card-inner {
-    border-color: rgba(255, 107, 24, 0.3);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+.card-quote:hover {
+    transform: translateX(6px); /* Efek bergeser sedikit ke kanan saat hover */
 }
 
-.agenda-date {
-    width: 56px;
-    height: 56px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    border-radius: 12px;
-    background: #FFF0E9;
-    color: #FF6B18;
-    gap: 2px;
+.card-quote:hover .news-card-inner {
+    border-color: #B0BC8F;
+    box-shadow: 0 4px 20px rgba(56, 63, 28, 0.08);
 }
 
 /* ========================================
@@ -257,17 +255,17 @@ a {
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-    background: #EEF0F7;
+    background: #F8F3E1; /* Putih Tulang */
     border-radius: 4px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-    background: #FF6B18;
+    background: #383F1C; /* Hijau Rimba */
     border-radius: 4px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-    background: #e5571f;
+    background: #B0BC8F; /* Sage Green */
 }
 
 /* ========================================
@@ -281,6 +279,7 @@ a {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    color: #383F1C; /* Hijau Rimba */
 }
 
 #Content-wrapper ul {
@@ -305,6 +304,7 @@ a {
 #Content-wrapper h6 {
     font-weight: 700;
     font-size: unset;
+    color: #383F1C; /* Hijau Rimba */
 }
 
 #Content-wrapper h2 {
@@ -318,15 +318,16 @@ a {
 }
 
 #Content-wrapper ins {
-    color: #FF6B18;
+    color: #B0BC8F; /* Sage Green */
 }
 
 #Content-wrapper a {
-    color: #FF6B18;
+    color: #B0BC8F; /* Sage Green */
 }
 
 #Content-wrapper a:hover {
     text-decoration: underline;
+    color: #383F1C;
 }
 
 #Content-wrapper figure {
@@ -372,4 +373,138 @@ section:nth-of-type(3) {
 
 section:nth-of-type(4) {
     animation-delay: 0.15s;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+.site-footer {
+    margin-top: 80px;
+    padding: 0 16px 0;
+    background: #383F1C; /* Hijau Rimba */
+}
+
+.footer-card {
+    max-width: 1130px;
+    margin: 0 auto;
+    padding: 48px 52px 0;
+}
+
+/* -- Top Section (brand left, links right) -- */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    padding-bottom: 40px;
+}
+
+/* Brand Column */
+.footer-brand-col {
+    max-width: 380px;
+    flex-shrink: 0;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.footer-brand-logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.footer-brand-name {
+    font-size: 15px;
+    font-weight: 800;
+    color: #F8F3E1; /* Putih Tulang */
+    letter-spacing: -0.3px;
+}
+
+.footer-description {
+    font-size: 13px;
+    line-height: 1.7;
+    color: rgba(248, 243, 225, 0.45); /* Putih Tulang Transparan */
+    margin-bottom: 20px;
+}
+
+.footer-quote {
+    font-style: italic;
+    font-size: 12px;
+    line-height: 1.6;
+    color: rgba(248, 243, 225, 0.35);
+    font-family: 'Georgia', serif;
+    border-left: 3px solid #B0BC8F; /* Sage Green */
+    padding-left: 14px;
+    margin: 0;
+}
+
+.footer-quote cite {
+    display: block;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 11px;
+    color: #B0BC8F; /* Sage Green */
+    margin-top: 6px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Nav Columns */
+.footer-nav-columns {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-nav-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-nav-heading {
+    font-size: 13px;
+    font-weight: 700;
+    color: #F8F3E1; /* Putih Tulang */
+    margin-bottom: 16px;
+    letter-spacing: -0.1px;
+}
+
+.footer-nav-link {
+    font-size: 13px;
+    color: rgba(248, 243, 225, 0.45);
+    line-height: 1;
+    padding: 6px 0;
+    transition: color 0.2s ease;
+}
+
+.footer-nav-link:hover {
+    color: #B0BC8F; /* Sage Green */
+}
+
+/* -- Bottom Bar -- */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(248, 243, 225, 0.1);
+    padding: 20px 0;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: rgba(248, 243, 225, 0.35);
+}
+
+.footer-credit {
+    font-size: 12px;
+    color: rgba(248, 243, 225, 0.35);
+}
+
+.footer-credit strong {
+    color: #B0BC8F; /* Sage Green */
+    font-weight: 700;
 }

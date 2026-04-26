@@ -1,30 +1,45 @@
-    <!-- FOOTER -->
-   <footer style="margin-top: 80px; border-top: 1px solid #EEF0F7; background: white; padding: 40px 0 24px 0;">
-    <div class="max-w-[1130px] mx-auto">
-        <div style="text-align: center; margin-bottom: 30px;">
-            <p style="font-style: italic; color: #7F848D; font-size: 14px; font-family: 'Georgia', serif;">
-                "Orang boleh pandai setinggi langit, tapi selama ia tidak menulis, ia akan hilang di dalam masyarakat dan dari sejarah. Menulis adalah bekerja untuk keabadian."
-            </p>
-            <span style="font-size: 12px; color: #A3A6AE; font-weight: bold;">— Pramoedya Ananta Toer</span>
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-card">
+
+        {{-- Top Section --}}
+        <div class="footer-top">
+
+            {{-- Left: Brand + Description --}}
+            <div class="footer-brand-col">
+                <a href="{{ route('home') }}" class="footer-brand">
+                    <img src="{{ asset('assets/images/icons/download.jpg.jpeg') }}" alt="SMK Al Hafidz Leuwiliang" class="footer-brand-logo" />
+                    <span class="footer-brand-name">GALERI BAHASA INDONESIA</span>
+                </a>
+
+                <p class="footer-description">
+                    Galeri Pembelajaran Bahasa Indonesia — tempat dokumentasi karya, informasi, dan kegiatan siswa SMK Al Hafidz Leuwiliang.
+                </p>
+
+                <blockquote class="footer-quote">
+                    "Menulis adalah bekerja untuk keabadian."
+                    <cite>— Pramoedya Ananta Toer</cite>
+                </blockquote>
+            </div>
+
+            {{-- Right: Link Columns --}}
+            <div class="footer-nav-columns">
+                <div class="footer-nav-col">
+                    <h4 class="footer-nav-heading">Navigasi</h4>
+                    <a href="{{ route('home') }}#Galeri-Sekolah" class="footer-nav-link">Galeri Sekolah</a>
+                    <a href="{{ route('home') }}#Informasi-Terkini" class="footer-nav-link">Informasi</a>
+                    <a href="{{ route('home') }}#Pojok-Literasi" class="footer-nav-link">kutipan</a>
+                    <a href="{{ route('home') }}#Peta-Sekolah" class="footer-nav-link">Peta Sekolah</a>
+                </div>
+
+            </div>
         </div>
 
-        <div class="flex justify-between items-center" style="border-top: 1px dashed #EEF0F7; padding-top: 24px;">
-            <div class="flex items-center" style="gap: 8px;">
-                <div>
-                    <img src="{{ asset('assets/images/icons/download.jpg.jpeg') }}" alt="icon" style="width: 30px; height: 30px;" />
-                </div>
-                <div class="flex flex-col">
-                    <span class="font-bold text-[#1E2024]" style="font-size: 14px;">SMK Indonesia Digital</span>
-                    <span class="text-[#A3A6AE]" style="font-size: 11px;">Galeri Pembelajaran Bahasa Indonesia</span>
-                </div>
-            </div>
-            
-            <div class="text-right">
-                <p class="text-[#A3A6AE]" style="font-size: 12px;">
-                    &copy; {{ date('Y') }} · <strong>PPLG Al-Hafidz</strong>
-                </p>
-                <p class="text-[#A3A6AE]" style="font-size: 10px; margin-top: 2px;">Uji Kompetensi Keahlian PPLG</p>
-            </div>
+        {{-- Bottom Bar --}}
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; {{ date('Y') }} SMK Al Hafidz Leuwiliang. All rights reserved.</p>
+            <p class="footer-credit"><strong>PPLG Al-Hafidz</strong> · Uji Kompetensi Keahlian</p>
         </div>
+
     </div>
 </footer>

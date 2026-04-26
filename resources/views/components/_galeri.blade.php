@@ -25,7 +25,7 @@
                     <div class="w-full flex items-end justify-between relative z-20" style="padding: 40px;">
                         <div class="flex flex-col" style="gap: 8px; max-width: 680px;">
                             <span style="color: rgba(255,255,255,0.5); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px;">
-                                {{ $galery->post->kategori->judul ?? 'Galeri Sekolah' }}
+                                {{ $galery->post->kategori->judul ?? 'Galeri Informasi' }}
                             </span>
                             <a href="{{ route('post.show', $galery->post) }}" class="font-bold text-white hover:underline transition-all duration-300" style="font-size: 30px; line-height: 1.25;">
                                 {{ $postJudul }}
@@ -45,7 +45,7 @@
                     <div class="absolute w-full h-full z-10" style="background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.1) 50%, transparent 100%);"></div>
                     <div class="w-full flex items-end justify-between relative z-20" style="padding: 40px;">
                         <div class="flex flex-col" style="gap: 8px; max-width: 680px;">
-                            <span style="color: rgba(255,255,255,0.5); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px;">Galeri Sekolah</span>
+                            <span style="color: rgba(255,255,255,0.5); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px;">Galeri Bahasa Indonesia</span>
                             <span class="font-bold text-white" style="font-size: 30px; line-height: 1.25;">
                                 Belum Ada Galeri — Tambahkan via Dashboard
                             </span>

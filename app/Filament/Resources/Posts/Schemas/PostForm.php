@@ -15,7 +15,8 @@ class PostForm
     {
         return $schema
             ->components([
-                TextInput::make('Judul')
+                TextInput::make('judul')
+                    ->label('Judul')
                     ->required(),
                 Select::make('kategori_id')
                     ->relationship('kategori', 'Judul')
@@ -48,9 +49,8 @@ class PostForm
                             ->disk('public')
                             ->directory('galeri-fotos')
                             ->reorderable()
-                            ->maxSize(2048)
-                            ->columnSpanFull()
-                            ->dehydrated(false),
+                            ->maxSize(10240)
+                            ->columnSpanFull(),
                     ]),
             ]);
     }
