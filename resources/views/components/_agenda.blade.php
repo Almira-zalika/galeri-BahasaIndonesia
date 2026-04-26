@@ -9,7 +9,7 @@
         
         <div class="card-news" style="background: white; border-radius: 24px; padding: 20px; border: 1px solid #E7E1C5; display: flex; align-items: center; gap: 20px; transition: all 0.3s ease;">
             <div style="width: 120px; height: 120px; overflow: hidden; border-radius: 16px; flex-shrink: 0; background: #f0f0f0;">
-                <img src="{{ asset('assets/images/Tokoh/Sutan Takdir.jfif') }}" 
+                <img src="{{ asset('assets/images/Tokoh/Sutan Takdir Alisjahbana.jfif') }}" 
                      style="width: 100%; height: 100%; object-fit: cover;" 
                      alt="Sutan Takdir">
             </div>

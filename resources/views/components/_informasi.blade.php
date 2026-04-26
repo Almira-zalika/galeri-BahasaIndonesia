@@ -21,7 +21,9 @@
                 <div class="news-card-inner">
                     
                     <div class="news-thumb">
-                        <span class="card-badge">{{ $post->kategori->judul ?? 'INFO' }}</span>
+                        <span class="card-badge">
+                            {{ $post->kategori->Judul ?? $post->kategori->judul ?? 'UMUM' }}
+                        </span>
                         
                         <img src="{{ $thumbnail ? asset('storage/' . $thumbnail) : asset('assets/images/thumbnails/th-building.png') }}" 
                              class="news-img" 

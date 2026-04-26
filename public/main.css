@@ -209,6 +209,37 @@ a {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
+.kategori-tag { 
+    /* KUNCI UTAMA: Agar lebar otomatis mengikuti teks */
+    display: inline-flex; 
+    align-items: center;
+    width: fit-content; 
+
+    /* Ukuran & Bentuk */
+    padding: 6px 18px; /* Tambah padding kanan-kiri agar lebih lonjong */
+    background: #E7E1C5; 
+    color: #383F1C; 
+    font-size: 11px; 
+    font-weight: 800; /* Dibuat lebih tebal agar mirip contoh */
+    border-radius: 999px; /* Angka besar untuk bulat sempurna */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.kategori-tag-white { 
+    /* Samakan strukturnya agar tidak panjang */
+    display: inline-flex;
+    width: fit-content;
+    
+    padding: 6px 18px;
+    background: rgba(248, 243, 225, 0.3); /* Sedikit lebih jelas transparansinya */
+    color: #F8F3E1; 
+    backdrop-filter: blur(8px); 
+    border: 1px solid rgba(248, 243, 225, 0.4); 
+    border-radius: 999px;
+    text-transform: uppercase;
+}
+
 /* ========================================
    QUOTES / LITERACY CARDS (Pengganti Agenda)
    ======================================== */

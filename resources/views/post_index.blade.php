@@ -6,7 +6,7 @@
 --}}
 
 @section('content')
-<div style="background: #F8FAFC; min-height: 100vh; padding: 60px 0;">
+<div style="background: #F9F9FC; min-height: 100vh; padding: 60px 0;">
     <div class="container mx-auto" style="max-width: 1130px; padding: 0 20px;">
         
         <div style="text-align: center; margin-bottom: 50px;">
@@ -47,7 +47,7 @@
         </div>
 
         <div style="text-align: center; margin-top: 60px;">
-            <a href="{{ url('/') }}" style="display: inline-block; padding: 12px 30px; background: white; border: 1px solid #EEF0F7; border-radius: 50px; text-decoration: none; color: #1A1D26; font-weight: 600; font-size: 14px;">
+            <a href="{{ url('/') }}" style="display: inline-block; padding: 12px 30px; background: white; border: 1px solid #EEF0F7; border-radius: 50px; text-decoration: none; color: #B0BC8F; font-weight: 600; font-size: 14px;">
                 ← Kembali ke Beranda
             </a>
         </div>
